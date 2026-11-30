@@ -1,0 +1,20 @@
+[project]
+name = "rag-mm-ag"
+version = "0.1.0"
+description = "TP3 - RAG Multi Modal Agentique (CLIP, ChromaDB, LangGraph)"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "chromadb>=1.5.9",
+    "ipykernel>=7.4.0",
+    "matplotlib>=3.11.2",
+    "open-clip-torch>=3.3.0",
+    "pymupdf>=2.0",
+    "torch>=2.14.1",
+    "pillow",
+    "langchain",
+    "langchain-ollama",
+    "langchain-text-splitters",
+    "langgraph",
+    "langchain-google-genai>=4.5.3",
+]
